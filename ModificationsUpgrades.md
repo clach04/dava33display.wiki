@@ -11,7 +11,7 @@ There are multiple reports of increasing memory and changing the CPU.
 
 ## Memory / RAM ##
 
-![http://dava33display.googlecode.com/svn/wiki/static/pics/hddmr9000_x800.jpg](http://dava33display.googlecode.com/svn/wiki/static/pics/hddmr9000_x800.jpg)
+![static/pics/hddmr9000_x800.jpg](static/pics/hddmr9000_x800.jpg)
 
 The 4 DDR2 memory slots are located underneath the DVD drive (bottom center of image above ). It may be possible to slide the DIMMS in from the side. I ended up unscrewing the 4 hard drive cage (bottom right) screws, removing the cage (unplugging power and data cable first) and then sliding in the DIMMS from the gap this creates.
 

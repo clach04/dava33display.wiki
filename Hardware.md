@@ -17,7 +17,7 @@ The display driver is for the USB TFT that comes as standard on the [ASUS DAV A3
 
 # MOXI HOME CINEMA HD DMR model HDDMR9000 #
 
-![http://dava33display.googlecode.com/svn/wiki/static/pics/hddmr9000_x800.jpg](http://dava33display.googlecode.com/svn/wiki/static/pics/hddmr9000_x800.jpg)
+![static/pics/hddmr9000_x800.jpg](static/pics/hddmr9000_x800.jpg)
 
 Seen on ebay, usually described as a "ASUS HTPC with HDMI". It looks like an A33 unless the front drop down panel and rear is examined closely. Most units ship without Operating Systems and remotes/keyboard/mice. See SoftwareAndDrivers for information on OS and drivers.
 
@@ -64,7 +64,7 @@ ID 1784:0006 TopSeed Technology Corp. eHome Infrared Transceiver
 ## BIOS information ##
 
   * Phoenix - AwardBIOS v6.00PG
-  * ASUS M2NPV2-DHS ACPI BIOS [Revision 0110](https://code.google.com/p/dava33display/source/detail?r=0110)
+  * ASUS M2NPV2-DHS ACPI BIOS Revision 0110 (on Google Code)
   * BIOS: 06/28/2007-C51PV-MCP51-M2NPV2DH-00
   * Keys:
     * DEL - setup

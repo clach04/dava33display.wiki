@@ -1,6 +1,6 @@
 
 
-![http://dava33display.googlecode.com/svn/wiki/static/pics/pyv2_display_white.png](http://dava33display.googlecode.com/svn/wiki/static/pics/pyv2_display_white.png)
+![static/pics/pyv2_display_white.png](static/pics/pyv2_display_white.png)
 
 # Introduction #
 
