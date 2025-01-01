@@ -73,7 +73,7 @@ ID 1784:0006 TopSeed Technology Corp. eHome Infrared Transceiver
   * GFX setting in BIOS appears to be set to PCI-E (rather than internal VGA)
 
 
-The motherboard of the this unit is a M2NPV2-DHS, this appears to be very similar to the [M2NPV-MX](RelatedHardware.md) motherboard (minus a few pieces of hardware). The manual for the M2NPV-MX is useful for this machine even if the motherboard is not identical.
+The motherboard of the this unit is a M2NPV2-DHS, this appears to be very similar to the [M2NPV-MX](RelatedHardware) motherboard (minus a few pieces of hardware). The manual for the M2NPV-MX is useful for this machine even if the motherboard is not identical.
 
 For information on upgrading the hardware see ModificationsUpgrades.
 

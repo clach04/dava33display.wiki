@@ -26,18 +26,18 @@ There are currently 2 tools for the display:
 
 This is the current version of the display tool and is cross platform.
 
-See [PythonVersion](PythonVersion.md)
+See [PythonVersion](PythonVersion)
 
 
 ## C version
 
 This is the older, less capable version of the display tool and is Linux only.
 
-See [BuildNotes](BuildNotes.md)
+See [BuildNotes](BuildNotes)
 
 
 ## More Information
 
 There are also resources related to drivers and software as there are no manuals for the MOXI unit.
 
-There is more information in the wiki, for example [Hardware](Hardware.md), [ModificationsUpgrades](ModificationsUpgrades.md), [SoftwareAndDrivers](SoftwareAndDrivers.md).
+There is more information in the wiki, for example [Hardware](Hardware), [ModificationsUpgrades](ModificationsUpgrades), [SoftwareAndDrivers](SoftwareAndDrivers).
