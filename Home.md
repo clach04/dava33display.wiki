@@ -41,3 +41,5 @@ See [BuildNotes](BuildNotes)
 There are also resources related to drivers and software as there are no manuals for the MOXI unit.
 
 There is more information in the wiki, for example [Hardware](Hardware), [ModificationsUpgrades](ModificationsUpgrades), [SoftwareAndDrivers](SoftwareAndDrivers).
+
+Also see [Resources](Resources).
