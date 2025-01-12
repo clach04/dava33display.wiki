@@ -63,14 +63,18 @@ Install drivers for both before using asusdisplay. In theory the driver is avail
 
 ### Windows Temperature ###
 
-Display of temperatures under Windows 7 is option and depends on:
+Display of temperatures under Windows 7 is optional and depends on:
   * [Open Hardware Monitor 0.3.2 Beta](http://openhardwaremonitor.org/) also available at [Google Code](http://code.google.com/p/open-hardware-monitor/)
     * it also requires the [Python WMI interface](http://timgolden.me.uk/python/wmi/)
       * which in turn requires [pywin32](http://sourceforge.net/projects/pywin32/files/).
 
 OHM must be running when asusdisplay is running, otherwise temp is not displayed. OHM can be started after asusdisplay. OHM requires admin permissions (if UAC is on, user is prompted for permission). One way to avoid the UAC prompt, without disabling UAC, is to use a scheduled task as a workaround. See http://social.technet.microsoft.com/Forums/en/w7itprosecurity/thread/6822b712-8fc3-4253-8856-25e99f144262, http://www.howtogeek.com/howto/windows-vista/create-administrator-mode-shortcuts-without-uac-prompts-in-windows-vista/
 
-TODO consider looking at http://remotehrdwaremonitor.codeplex.com/
+TODO consider looking at:
+  * https://github.com/mathoudebine/turing-smart-screen-python/wiki/System-monitor-:-hardware-support
+      * LibreHardwareMonitor
+      * https://github.com/mathoudebine/turing-smart-screen-python/tree/main/external/LibreHardwareMonitor
+  * http://remotehrdwaremonitor.codeplex.com/
 
 
 # Roadmap / Possible Futures #
