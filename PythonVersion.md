@@ -77,8 +77,7 @@ TODO consider looking at:
   * https://github.com/Levminer/cores REST access to [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
   * https://www.hwinfo.com/licenses/
   * CPUID's HWMonitor https://www.cpuid.com/softwares/hwmonitor-pro.html
-  * 
-  http://remotehrdwaremonitor.codeplex.com/ note dead site
+  * http://remotehrdwaremonitor.codeplex.com/ note dead site, https://wiki.archiveteam.org/index.php/CodePlex
 
 
 # Roadmap / Possible Futures #
