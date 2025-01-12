@@ -72,7 +72,7 @@ OHM must be running when asusdisplay is running, otherwise temp is not displayed
 
 TODO consider looking at:
   * https://github.com/mathoudebine/turing-smart-screen-python/wiki/System-monitor-:-hardware-support
-      * LibreHardwareMonitor
+      * [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
       * https://github.com/mathoudebine/turing-smart-screen-python/tree/main/external/LibreHardwareMonitor
   * http://remotehrdwaremonitor.codeplex.com/
 
