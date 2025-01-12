@@ -76,8 +76,9 @@ TODO consider looking at:
       * https://github.com/mathoudebine/turing-smart-screen-python/tree/main/external/LibreHardwareMonitor
   * https://github.com/Levminer/cores REST access to [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
   * https://www.hwinfo.com/licenses/
-  * CPUID's HWMonitor
-  http://remotehrdwaremonitor.codeplex.com/
+  * CPUID's HWMonitor https://www.cpuid.com/softwares/hwmonitor-pro.html
+  * 
+  http://remotehrdwaremonitor.codeplex.com/ note dead site
 
 
 # Roadmap / Possible Futures #
