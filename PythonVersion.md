@@ -74,6 +74,7 @@ TODO consider looking at:
   * https://github.com/mathoudebine/turing-smart-screen-python/wiki/System-monitor-:-hardware-support
       * [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
       * https://github.com/mathoudebine/turing-smart-screen-python/tree/main/external/LibreHardwareMonitor
+  * https://www.hwinfo.com/licenses/
   * http://remotehrdwaremonitor.codeplex.com/
 
 
