@@ -78,6 +78,7 @@ TODO consider looking at:
   * https://www.hwinfo.com/licenses/
   * CPUID's HWMonitor https://www.cpuid.com/softwares/hwmonitor-pro.html
   * http://remotehrdwaremonitor.codeplex.com/ note dead site, https://wiki.archiveteam.org/index.php/CodePlex
+  * https://github.com/giampaolo/psutil/blob/master/scripts/temperatures.py (no temps on windows?)
 
 
 # Roadmap / Possible Futures #
